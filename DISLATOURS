@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DISLA TOUR | Tours y Excursiones desde Higüey · Viaja · Vive · Descubre</title>
+  <meta name="description" content="Tours y excursiones en República Dominicana con salidas desde Higüey. Aventuras, recuerdos y experiencias inolvidables con Disla Tour (@dislatour)." />
+
+  <!-- Google Fonts: Montserrat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tropical: {
+              DEFAULT: '#16A34A',
+              dark: '#15803D',
+              light: '#DCFCE7',
+            },
+            caribe: {
+              DEFAULT: '#0284C7',
+              dark: '#0369A1',
+              light: '#E0F2FE',
+            },
+            sol: {
+              DEFAULT: '#FACC15',
+              dark: '#EAB308',
+              light: '#FEF9C3',
+            },
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -5px rgba(15, 23, 42, 0.08)',
+            card: '0 20px 40px -15px rgba(2, 132, 199, 0.14)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-ink font-sans antialiased selection:bg-tropical selection:text-white overflow-x-hidden">
+
+  <!-- Barra de Navegación Superior Fija -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo Vectorial SVG de DISLA TOUR -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-12 rounded-2xl bg-slate-50 border border-slate-100 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+            <svg viewBox="0 0 64 64" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Disla Tour">
+              <!-- Montaña izquierda verde tropical -->
+              <path d="M10 38L24 18L33 30L21 38H10Z" fill="#16A34A" />
+              <!-- Montaña derecha verde tropical -->
+              <path d="M23 38L36 22L50 38H23Z" fill="#15803D" />
+              <!-- Flecha ascendente blanca y verde -->
+              <path d="M15 40L44 14M44 14H34M44 14V24" stroke="#16A34A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Olas inferiores azul caribe -->
+              <rect x="11" y="42" width="42" height="4" rx="2" fill="#0284C7" />
+              <rect x="16" y="48" width="32" height="4" rx="2" fill="#0284C7" />
+              <rect x="22" y="54" width="20" height="4" rx="2" fill="#0369A1" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <div class="font-heading font-black text-xl sm:text-2xl tracking-tight leading-none">
+              <span class="text-tropical">DISLA</span>
+              <span class="text-caribe">TOUR</span>
+            </div>
+            <span class="text-[10px] font-bold tracking-[0.2em] text-slate-500 mt-1 uppercase">
+              Viaja · Vive · Descubre
+            </span>
+          </div>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#inicio" class="text-sm font-semibold text-slate-700 hover:text-caribe transition-colors">Inicio</a>
+          <a href="#experiencias" class="text-sm font-semibold text-slate-700 hover:text-caribe transition-colors">Experiencias</a>
+          <a href="#como-funciona" class="text-sm font-semibold text-slate-700 hover:text-caribe transition-colors">Cómo Reservar</a>
+          <a href="#contacto" class="text-sm font-semibold text-slate-700 hover:text-caribe transition-colors">Contacto</a>
+        </nav>
+
+        <!-- Botón Reserva Directa WhatsApp & Menú Móvil -->
+        <div class="flex items-center gap-3">
+          <a
+            href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20pr%C3%B3ximas%20salidas%20desde%20Hig%C3%BCey."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-tropical hover:bg-tropical-dark text-white font-semibold text-sm px-4 sm:px-5 py-3 rounded-2xl shadow-md hover:shadow-lg transition-all active:scale-95"
+          >
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span class="hidden sm:inline">Reservar</span>
+            <span class="sm:hidden">WhatsApp</span>
+          </a>
+
+          <!-- Botón Hamburguesa Móvil -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Abrir menú"
+            class="md:hidden p-3 rounded-2xl text-slate-700 hover:bg-slate-100 transition-colors"
+          >
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-caribe-light hover:text-caribe">Inicio</a>
+      <a href="#experiencias" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-caribe-light hover:text-caribe">Experiencias</a>
+      <a href="#como-funciona" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-caribe-light hover:text-caribe">Cómo Reservar</a>
+      <a href="#contacto" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-caribe-light hover:text-caribe">Contacto</a>
+      <div class="pt-2">
+        <a
+          href="tel:+18492669905"
+          class="flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-caribe text-white font-semibold text-sm"
+        >
+          Llamar al 849-266-9905
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección Hero -->
+  <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden bg-gradient-to-b from-caribe-light/60 via-white to-white">
+    <!-- Elementos decorativos suaves -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sol/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute top-40 -left-24 w-80 h-80 rounded-full bg-tropical/10 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Columna de Texto Principal -->
+        <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+          <!-- Etiqueta Superior -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white border border-caribe/20 shadow-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-tropical animate-pulse"></span>
+            <span class="text-xs sm:text-sm font-bold text-ink tracking-wide">
+              SALIDAS DESDE HIGÜEY · REPÚBLICA DOMINICANA 🇩🇴
+            </span>
+          </div>
+
+          <!-- Lema Principal -->
+          <h1 class="font-heading font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-ink leading-[1.1]">
+            <span class="text-caribe">VIAJA</span>
+            <span class="text-sol mx-1">·</span>
+            <span class="text-tropical">VIVE</span>
+            <span class="text-sol mx-1">·</span>
+            <span class="text-ink">DESCUBRE</span>
+          </h1>
+
+          <!-- Subtítulo Real de la Marca -->
+          <p class="text-base sm:text-lg lg:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
+            Tours y excursiones en República Dominicana con <strong class="text-ink font-bold">salidas desde Higüey</strong>. Creamos <span class="text-tropical font-semibold">aventuras</span>, <span class="text-caribe font-semibold">recuerdos</span> y <span class="text-ink font-semibold">experiencias</span> únicas para que disfrutes al máximo cada destino.
+          </p>
+
+          <!-- Botones de Acción -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a
+              href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20me%20gustar%C3%ADa%20reservar%20o%20conocer%20los%20tours%20disponibles%20desde%20Hig%C3%BCey."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-tropical hover:bg-tropical-dark text-white font-heading font-bold text-base px-7 py-4 rounded-2xl shadow-lg hover:shadow-xl transition-all active:scale-95"
+            >
+              <span>Reservar por WhatsApp</span>
+              <span class="bg-white/20 px-2.5 py-0.5 rounded-lg text-sm font-sans">849-266-9905</span>
+            </a>
+
+            <a
+              href="#experiencias"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-ink border-2 border-slate-200 hover:border-caribe font-heading font-bold text-base px-7 py-4 rounded-2xl transition-all active:scale-95"
+            >
+              <span>Explorar Experiencias</span>
+              <svg class="w-5 h-5 text-caribe" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Insignias de Categorías del Perfil -->
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-tropical-light text-tropical-dark text-xs sm:text-sm font-bold">
+              🌴 Aventura
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-caribe-light text-caribe-dark text-xs sm:text-sm font-bold">
+              🏖️ Playa
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sol-light text-amber-800 text-xs sm:text-sm font-bold">
+              ☀️ Sol
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold">
+              ✨ Experiencias
+            </span>
+          </div>
+        </div>
+
+        <!-- Columna Visual / Tarjeta Destacada -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-card border-4 border-white bg-slate-900">
+            <img
+              src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.src='https://placehold.co/800x900/0284C7/FFFFFF?text=DISLA+TOUR+%C2%B7+RD'"
+              alt="Playa tropical y palmeras en República Dominicana - Disla Tour"
+              class="w-full h-[380px] sm:h-[460px] object-cover object-center"
+            />
+            <!-- Degradado superior e inferior -->
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+
+            <!-- Insignia superior -->
+            <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="px-3.5 py-1.5 rounded-xl bg-white/95 backdrop-blur-sm text-ink font-heading font-extrabold text-xs tracking-wide shadow">
+                @dislatour
+              </span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-sol text-ink font-heading font-extrabold text-xs shadow">
+                🇩🇴 RD
+              </span>
+            </div>
+
+            <!-- Tarjeta flotante inferior -->
+            <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 shadow-lg">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-caribe">Punto de partida</p>
+                  <p class="font-heading font-extrabold text-base sm:text-lg text-ink">Salidas desde Higüey</p>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Aventuras · Recuerdos · Experiencias</p>
+                </div>
+                <a
+                  href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20quiero%20reservar%20mi%20pr%C3%B3xima%20aventura."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Contactar por WhatsApp"
+                  class="shrink-0 w-12 h-12 rounded-2xl bg-tropical hover:bg-tropical-dark text-white flex items-center justify-center shadow-md transition-transform hover:scale-105"
+                >
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Categorías / Experiencias con Filtros Interactivos -->
+  <section id="experiencias" class="py-16 sm:py-24 bg-slate-50/70 border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Encabezado de Sección -->
+      <div class="max-w-3xl mx-auto text-center space-y-4">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-caribe-light text-caribe-dark font-heading font-bold text-xs uppercase tracking-widest">
+          Explora con Disla Tour
+        </span>
+        <h2 class="font-heading font-black text-3xl sm:text-4xl text-ink tracking-tight">
+          Elige tu próxima experiencia en RD
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Organizamos salidas desde Higüey diseñadas para conectar con la naturaleza, disfrutar del Caribe y crear recuerdos inolvidables.
+        </p>
+      </div>
+
+      <!-- Filtros Interactivos -->
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3" role="tablist" aria-label="Filtrar experiencias">
+        <button
+          type="button"
+          data-filter="all"
+          class="filter-btn active px-5 py-3 rounded-2xl font-heading font-bold text-xs sm:text-sm bg-ink text-white shadow-sm transition-all"
+        >
+          Todas las categorías
+        </button>
+        <button
+          type="button"
+          data-filter="aventura"
+          class="filter-btn px-5 py-3 rounded-2xl font-heading font-bold text-xs sm:text-sm bg-white text-slate-700 border border-slate-200 hover:border-tropical transition-all"
+        >
+          🌴 Aventura
+        </button>
+        <button
+          type="button"
+          data-filter="playa"
+          class="filter-btn px-5 py-3 rounded-2xl font-heading font-bold text-xs sm:text-sm bg-white text-slate-700 border border-slate-200 hover:border-caribe transition-all"
+        >
+          🏖️ Playa
+        </button>
+        <button
+          type="button"
+          data-filter="sol"
+          class="filter-btn px-5 py-3 rounded-2xl font-heading font-bold text-xs sm:text-sm bg-white text-slate-700 border border-slate-200 hover:border-sol-dark transition-all"
+        >
+          ☀️ Sol
+        </button>
+        <button
+          type="button"
+          data-filter="experiencias"
+          class="filter-btn px-5 py-3 rounded-2xl font-heading font-bold text-xs sm:text-sm bg-white text-slate-700 border border-slate-200 hover:border-ink transition-all"
+        >
+          ✨ Experiencias
+        </button>
+      </div>
+
+      <!-- Grid de Tarjetas -->
+      <div id="experiences-grid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+
+        <!-- Tarjeta 1: Aventura -->
+        <article data-category="aventura" class="exp-card group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-card transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=800&q=80"
+              onerror="this.src='https://placehold.co/600x400/16A34A/FFFFFF?text=Aventura+RD'"
+              alt="Rutas de aventura y naturaleza en República Dominicana"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-xl bg-tropical text-white font-heading font-bold text-xs shadow">
+              🌴 Aventura
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <div>
+              <h3 class="font-heading font-extrabold text-xl text-ink">Rutas de Aventura</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Explora ríos, montañas, senderos y adrenalina pura en excursiones llenas de energía saliendo desde Higüey.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20tours%20de%20Aventura%20saliendo%20desde%20Hig%C3%BCey."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-2xl bg-tropical-light hover:bg-tropical text-tropical-dark hover:text-white font-heading font-bold text-xs sm:text-sm transition-colors"
+            >
+              <span>Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Playa -->
+        <article data-category="playa" class="exp-card group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-card transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+              onerror="this.src='https://placehold.co/600x400/0284C7/FFFFFF?text=Playas+RD'"
+              alt="Playas cristalinas en República Dominicana"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-xl bg-caribe text-white font-heading font-bold text-xs shadow">
+              🏖️ Playa
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <div>
+              <h3 class="font-heading font-extrabold text-xl text-ink">Escapadas de Playa</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Arena blanca, aguas turquesas y los rincones costeros más espectaculares de nuestra isla para desconectar y disfrutar.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20excursiones%20de%20Playa%20saliendo%20desde%20Hig%C3%BCey."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-2xl bg-caribe-light hover:bg-caribe text-caribe-dark hover:text-white font-heading font-bold text-xs sm:text-sm transition-colors"
+            >
+              <span>Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Sol -->
+        <article data-category="sol" class="exp-card group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-card transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+              onerror="this.src='https://placehold.co/600x400/FACC15/0F172A?text=Sol+Caribe%C3%B1o'"
+              alt="Días de sol y paseo en bote en el Caribe"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-xl bg-sol text-ink font-heading font-bold text-xs shadow">
+              ☀️ Sol
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <div>
+              <h3 class="font-heading font-extrabold text-xl text-ink">Días de Sol y Caribe</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Paseos llenos de buena vibra, ambiente tropical y momentos perfectos bajo el sol dominicano con todo coordinado.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20me%20interesa%20conocer%20los%20tours%20de%20Sol%20saliendo%20desde%20Hig%C3%BCey."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-2xl bg-sol-light hover:bg-sol text-amber-900 hover:text-ink font-heading font-bold text-xs sm:text-sm transition-colors"
+            >
+              <span>Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4: Experiencias Personalizadas -->
+        <article data-category="experiencias" class="exp-card group bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-card transition-all duration-300 flex flex-col">
+          <div class="relative h-52 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800&q=80"
+              onerror="this.src='https://placehold.co/600x400/0F172A/FFFFFF?text=Experiencias+Disla+Tour'"
+              alt="Grupos y amigos viviendo experiencias en República Dominicana"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-xl bg-ink text-white font-heading font-bold text-xs shadow">
+              ✨ Experiencias
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <div>
+              <h3 class="font-heading font-extrabold text-xl text-ink">Experiencias y Grupos</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Salidas para amigos, familias, parejas o grupos privados desde Higüey. Cuéntanos tu idea y armamos tu recorrido.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20quisiera%20cotizar%20una%20experiencia%20o%20salida%20grupal%20desde%20Hig%C3%BCey."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-2xl bg-slate-100 hover:bg-ink text-ink hover:text-white font-heading font-bold text-xs sm:text-sm transition-colors"
+            >
+              <span>Cotizar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: Salidas desde Higüey · ¿Cómo funciona? + Formulario Rápido WhatsApp -->
+  <section id="como-funciona" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Columna Izquierda: 3 Pasos Claros -->
+        <div class="lg:col-span-6 space-y-8">
+          <div class="space-y-3">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-tropical-light text-tropical-dark font-heading font-bold text-xs uppercase tracking-widest">
+              Salidas desde Higüey
+            </span>
+            <h2 class="font-heading font-black text-3xl sm:text-4xl text-ink tracking-tight">
+              ¿Cómo reservar tu tour con Disla Tour?
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg">
+              Planificar tu próxima salida en República Dominicana es rápido, directo y personalizado.
+            </p>
+          </div>
+
+          <div class="space-y-5">
+            <!-- Paso 1 -->
+            <div class="flex items-start gap-4 p-5 rounded-3xl bg-slate-50 border border-slate-100">
+              <div class="w-12 h-12 shrink-0 rounded-2xl bg-caribe text-white font-heading font-black text-lg flex items-center justify-center shadow-sm">
+                1
+              </div>
+              <div>
+                <h3 class="font-heading font-extrabold text-lg text-ink">Elige tu experiencia</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                  Selecciona entre nuestras categorías de Aventura, Playa, Sol o una salida especial con amigos y familia.
+                </p>
+              </div>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="flex items-start gap-4 p-5 rounded-3xl bg-slate-50 border border-slate-100">
+              <div class="w-12 h-12 shrink-0 rounded-2xl bg-tropical text-white font-heading font-black text-lg flex items-center justify-center shadow-sm">
+                2
+              </div>
+              <div>
+                <h3 class="font-heading font-extrabold text-lg text-ink">Reserva por WhatsApp al 849-266-9905</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                  Escríbenos directamente para confirmar disponibilidad, detalles de salida desde Higüey y asegurar tu cupo.
+                </p>
+              </div>
+            </div>
+
+            <!-- Paso 3 -->
+            <div class="flex items-start gap-4 p-5 rounded-3xl bg-slate-50 border border-slate-100">
+              <div class="w-12 h-12 shrink-0 rounded-2xl bg-sol text-ink font-heading font-black text-lg flex items-center justify-center shadow-sm">
+                3
+              </div>
+              <div>
+                <h3 class="font-heading font-extrabold text-lg text-ink">Disfruta tu aventura</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                  Llega al punto de encuentro en Higüey, relájate y vive una experiencia llena de recuerdos inolvidables.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario Interactivo de Consulta Rápida por WhatsApp -->
+        <div class="lg:col-span-6">
+          <div class="bg-gradient-to-br from-caribe-light/60 via-white to-tropical-light/50 p-6 sm:p-8 lg:p-10 rounded-3xl border border-slate-200/80 shadow-card">
+            <div class="space-y-2 mb-6">
+              <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-tropical-dark">
+                📲 Atención directa
+              </span>
+              <h3 class="font-heading font-black text-2xl sm:text-3xl text-ink">
+                Arma tu consulta rápida
+              </h3>
+              <p class="text-sm text-slate-600">
+                Completa estos datos y te enviaremos directo a nuestro WhatsApp (<strong>849-266-9905</strong>) con tu mensaje listo.
+              </p>
+            </div>
+
+            <form id="whatsapp-quick-form" class="space-y-4">
+              <div>
+                <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Tu nombre
+                </label>
+                <input
+                  type="text"
+                  id="client-name"
+                  required
+                  placeholder="Ej. Carlos Pérez"
+                  class="w-full px-4 py-3.5 rounded-2xl bg-white border border-slate-200 text-ink placeholder-slate-400 focus:outline-none focus:border-caribe focus:ring-2 focus:ring-caribe/20 text-sm font-medium"
+                />
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="tour-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                    Tipo de experiencia
+                  </label>
+                  <select
+                    id="tour-type"
+                    class="w-full px-4 py-3.5 rounded-2xl bg-white border border-slate-200 text-ink focus:outline-none focus:border-caribe focus:ring-2 focus:ring-caribe/20 text-sm font-medium"
+                  >
+                    <option value="Aventura">🌴 Aventura</option>
+                    <option value="Playa">🏖️ Playa</option>
+                    <option value="Sol">☀️ Sol y Caribe</option>
+                    <option value="Experiencia personalizada / Grupo">✨ Experiencia / Grupo</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="people-count" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                    Cantidad de personas
+                  </label>
+                  <input
+                    type="number"
+                    id="people-count"
+                    min="1"
+                    max="100"
+                    value="2"
+                    required
+                    class="w-full px-4 py-3.5 rounded-2xl bg-white border border-slate-200 text-ink focus:outline-none focus:border-caribe focus:ring-2 focus:ring-caribe/20 text-sm font-medium"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="client-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                  Mensaje o destino de interés (opcional)
+                </label>
+                <textarea
+                  id="client-notes"
+                  rows="3"
+                  placeholder="Cuéntanos qué destino te gustaría visitar o qué día prefieres salir desde Higüey..."
+                  class="w-full px-4 py-3 rounded-2xl bg-white border border-slate-200 text-ink placeholder-slate-400 focus:outline-none focus:border-caribe focus:ring-2 focus:ring-caribe/20 text-sm font-medium resize-none"
+                ></textarea>
+              </div>
+
+              <!-- Mensaje de validación inline -->
+              <div id="form-feedback" class="hidden p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-semibold"></div>
+
+              <button
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-3 bg-tropical hover:bg-tropical-dark text-white font-heading font-bold text-base py-4 px-6 rounded-2xl shadow-lg hover:shadow-xl transition-all active:scale-95"
+              >
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span>Enviar consulta a WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Comunidad e Instagram (@dislatour) -->
+  <section class="py-16 sm:py-20 bg-gradient-to-r from-caribe via-caribe-dark to-ink text-white relative overflow-hidden">
+    <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-tropical/25 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+
+        <div class="space-y-4 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 text-sol font-heading font-bold text-xs uppercase tracking-widest">
+            📸 Comunidad Disla Tour
+          </div>
+          <h2 class="font-heading font-black text-3xl sm:text-4xl tracking-tight">
+            Síguenos en Instagram como <span class="text-sol">@dislatour</span>
+          </h2>
+          <p class="text-white/90 text-base sm:text-lg leading-relaxed">
+            Mira nuestros próximos viajes, videos de aventuras, paisajes de playa y los mejores recuerdos de quienes viajan con nosotros desde Higüey.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0 w-full sm:w-auto">
+          <a
+            href="https://www.instagram.com/dislatour"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white text-ink hover:bg-sol font-heading font-extrabold text-sm sm:text-base px-7 py-4 rounded-2xl shadow-lg transition-all active:scale-95"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>Ver @dislatour</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Completo -->
+  <footer id="contacto" class="bg-ink text-slate-300 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+
+        <!-- Marca y Lema -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl bg-white flex items-center justify-center">
+              <svg viewBox="0 0 64 64" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M10 38L24 18L33 30L21 38H10Z" fill="#16A34A" />
+                <path d="M23 38L36 22L50 38H23Z" fill="#15803D" />
+                <path d="M15 40L44 14M44 14H34M44 14V24" stroke="#16A34A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="11" y="42" width="42" height="4" rx="2" fill="#0284C7" />
+                <rect x="16" y="48" width="32" height="4" rx="2" fill="#0284C7" />
+                <rect x="22" y="54" width="20" height="4" rx="2" fill="#0369A1" />
+              </svg>
+            </div>
+            <div>
+              <span class="font-heading font-black text-2xl text-white tracking-tight">
+                <span class="text-tropical">DISLA</span> <span class="text-caribe">TOUR</span>
+              </span>
+              <p class="text-[11px] font-bold tracking-[0.2em] text-slate-400 uppercase">
+                Viaja · Vive · Descubre
+              </p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+            Tours y excursiones en República Dominicana con salidas desde Higüey. Aventuras, recuerdos y experiencias diseñadas para ti.
+          </p>
+        </div>
+
+        <!-- Enlaces Rápidos -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider">Navegación</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#inicio" class="hover:text-sol transition-colors">Inicio</a></li>
+            <li><a href="#experiencias" class="hover:text-sol transition-colors">Experiencias</a></li>
+            <li><a href="#como-funciona" class="hover:text-sol transition-colors">Cómo Reservar</a></li>
+            <li><a href="https://www.instagram.com/dislatour" target="_blank" rel="noopener noreferrer" class="hover:text-sol transition-colors">Instagram (@dislatour)</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto Directo -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider">Contacto y Reservas</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-slate-800 text-tropical flex items-center justify-center shrink-0">📲</span>
+              <div>
+                <p class="text-xs text-slate-400">WhatsApp y Teléfono</p>
+                <a href="https://wa.me/18492669905" target="_blank" rel="noopener noreferrer" class="font-bold text-white hover:text-tropical transition-colors">
+                  849-266-9905
+                </a>
+                <span class="mx-1.5 text-slate-600">|</span>
+                <a href="tel:+18492669905" class="text-xs font-semibold text-caribe hover:underline">
+                  Llamar ahora
+                </a>
+              </div>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-slate-800 text-caribe flex items-center justify-center shrink-0">📍</span>
+              <div>
+                <p class="text-xs text-slate-400">Ubicación y Salidas</p>
+                <p class="font-semibold text-white">Higüey, República Dominicana 🇩🇴</p>
+              </div>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-slate-800 text-sol flex items-center justify-center shrink-0">📸</span>
+              <div>
+                <p class="text-xs text-slate-400">Instagram Oficial</p>
+                <a href="https://www.instagram.com/dislatour" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-sol transition-colors">
+                  @dislatour
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© <span id="current-year"></span> DISLA TOUR (@dislatour). Todos los derechos reservados.</p>
+        <p class="font-semibold text-slate-400">VIAJA · VIVE · DESCUBRE ☀️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp para Móvil y Escritorio -->
+  <a
+    href="https://wa.me/18492669905?text=Hola%20Disla%20Tour%2C%20quiero%20reservar%20un%20tour%20desde%20Hig%C3%BCey."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp con Disla Tour"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-tropical hover:bg-tropical-dark text-white font-heading font-bold text-sm px-4 py-3.5 rounded-full shadow-xl hover:scale-105 transition-all"
+  >
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span class="hidden sm:inline">849-266-9905</span>
+  </a>
+
+  <!-- Lógica Interactiva en JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Año actual en el footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 2. Menú móvil responsivo
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isHidden);
+        iconOpen.classList.toggle('hidden', isHidden);
+        iconClose.classList.toggle('hidden', !isHidden);
+      }
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', toggleMobileMenu);
+      }
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // 3. Filtros interactivos de categorías
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const expCards = document.querySelectorAll('.exp-card');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter');
+
+          // Actualizar estilos activos de los botones
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-ink', 'text-white', 'shadow-sm');
+            b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          });
+          btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          btn.classList.add('bg-ink', 'text-white', 'shadow-sm');
+
+          // Filtrar tarjetas
+          expCards.forEach((card) => {
+            const category = card.getAttribute('data-category');
+            if (selected === 'all' || category === selected) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 4. Formulario interactivo de consulta rápida hacia WhatsApp
+      const quickForm = document.getElementById('whatsapp-quick-form');
+      const feedbackEl = document.getElementById('form-feedback');
+
+      if (quickForm) {
+        quickForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          try {
+            const name = document.getElementById('client-name').value.trim();
+            const tourType = document.getElementById('tour-type').value;
+            const peopleCount = document.getElementById('people-count').value.trim();
+            const notes = document.getElementById('client-notes').value.trim();
+
+            if (!name) {
+              feedbackEl.textContent = 'Por favor escribe tu nombre antes de continuar.';
+              feedbackEl.classList.remove('hidden');
+              return;
+            }
+
+            feedbackEl.classList.add('hidden');
+
+            let message = `¡Hola Disla Tour! 👋 Mi nombre es *${name}*.\n`;
+            message += `Me interesa información para una salida desde *Higüey*:\n`;
+            message += `• *Experiencia:* ${tourType}\n`;
+            message += `• *Personas:* ${peopleCount || 1}\n`;
+            if (notes) {
+              message += `• *Detalles:* ${notes}\n`;
+            }
+            message += `\n¡Gracias!`;
+
+            const whatsappUrl = `https://wa.me/18492669905?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+          } catch (err) {
+            feedbackEl.textContent = 'Ocurrió un inconveniente al preparar el enlace. Puedes escribirnos directamente al 849-266-9905.';
+            feedbackEl.classList.remove('hidden');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
